@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมัครสมาชิก - ตัวอย่างฟอร์ม HTML</title>
+</head>
+
+<body>
+<h1>สมัครสมาชิก</h1>
+
+<form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+
+  <!-- ===== 1. ข้อมูลบัญชี ===== -->
+  <fieldset>
+    <legend>ข้อมูลบัญชี</legend>
+    <p>
+      ประเภทการสมัคร :
+      <input type="radio" id="online" name="register_type" value="online" checked>
+      <label for="online">ออนไลน์</label>
+
+      <input type="radio" id="wholesale" name="register_type" value="wholesale">
+      <label for="wholesale">ขายส่ง</label>
+    </p>
+    <p>
+      <label for="firstname">ชื่อ *</label><br>
+      <input type="text" id="firstname" name="firstname"
+             placeholder="กรุณาเพิ่มข้อมูลชื่อด้วยค่ะ" required>
+      
+    </p>
+    <p>
+      <label for="lastname">นามสกุล *</label><br>
+      <input type="text" id="lastname" name="lastname"
+             placeholder="กรุณาเพิ่มข้อมูลนามสกุลด้วยค่ะ" required>
+    </p>
+
+    <p>
+      <label for="individual_category">ประเภทบุคคล *</label><br>
+      <select id="individual_category" name="individual_category" required>
+        <option value="">-- เลือกประเภทบุคคล --</option>
+        <option value="individual">บุคคลธรรมดา</option>
+        <option value="juristic">นิติบุคคล</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="phone">เบอร์โทรศัพท์</label><br>
+      <input type="tel" id="phone" name="phone"
+             placeholder="0800000000" pattern="0[0-9]{9}"
+             title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0">
+    </p>
+
+    <p>
+      <label for="email">อีเมล *</label><br>
+      <input type="email" id="email" name="email"
+             placeholder="กรุณากรอกอีเมล" required autocomplete="email">
+    </p>
+
+    <p>
+      <label for="confirm_email">ยืนยันอีเมล *</label><br>
+      <input type="email" id="confirm_email" name="confirm_email"
+             placeholder="ยืนยันอีเมล" required>
+    </p>
+
+    <p>
+      <label for="password">รหัสผ่าน *</label><br>
+      <input type="password" id="password" name="password"
+             placeholder="กรุณากรอกรหัสผ่าน" required>
+    </p>
+
+    <p>
+      <label for="confirm_password">ยืนยันรหัสผ่าน *</label><br>
+      <input type="password" id="confirm_password" name="confirm_password"
+             placeholder="ยืนยันรหัสผ่าน" required>
+    </p>
+
+    <p>
+      <label for="gender">เพศ *</label><br>
+      <select id="gender" name="gender" required>
+        <option value="">-- กรุณาระบุเพศ --</option>
+        <option value="male">ชาย</option>
+        <option value="female">หญิง</option>
+        <option value="other">ไม่ระบุ</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="birthdate">วันเกิด</label><br>
+      <input type="date" id="birthdate" name="birthdate"
+             min="1950-01-01" max="2010-12-31">
+    </p>
+
+</form>
+  <p>เงื่อนไขข้อตกลง :</p>
+  <div style="border:1px solid #ccc; padding:10px; width:500px;">
+    <b>กรุณาอ่านเงื่อนไขอย่างละเอียด</b>
+    <p>เว็บไซต์ jib.co.th ขอขอบคุณทุกท่านที่เข้าใช้บริการเว็บไซต์ ก่อนทำการสมัครสมาชิก กรุณาอ่านข้อตกลงด้านล่างอย่างละเอียด</p>
+  <ol>
+    <li>เพื่อความสะดวก ทางเราได้ทำการจัดเก็บข้อมูลของท่านที่ได้กรอกรายละเอียดในระบบที่มีความปลอดภัย โดยถือว่าเป็นสิทธิและกรรมสิทธิ์ของเรา รวมไปถึงเบอร์ IP Address และวันเวลาที่ท่านได้เข้ามาใช้บริการด้วย</li>
+    <li>ท่านจะไม่ทำการใดๆ อันขัดต่อกฏหมาย ต่อศีลธรรมอันดี และก่อให้เกิดความเสียหาย ต่อ เว็บไซต์ jib.co.th, สังคม, ศาสนา, สถาบันพระมหากษัตริย์ ทั้งในส่วน ข้อความ, ภาพนิ่ง, ภาพเคลื่อนไหว, เสียง และ อื่น ๆ</li>
+    <li>ทางเราขอสงวนสิทธิ์ในการระงับการเป็นสมาชิก เมื่อท่านได้ทำเนื้อหา ที่ผิดต่อข้อตกลงข้างต้น โดยมิต้องแจ้งให้ทราบล่วงหน้า และทางเราจะไม่รับผิดชอบต่อความเสียหายใดๆ ทั้งสิ้น</li>
+    <li>การสมัครใช้บริการ www.jib.co.th จะเป็นแบบต่อเนื่อง ไม่สิ้นสุด โดยเป็นไปตามข้อกำหนดของการสมัครใช้บริการ เว้นแต่คุณจะยกเลิกการสมัครใช้บริการ หากต้องการยกเลิกการเป็นสมาชิก ติดต่อได้ที่ เจไอบี ออนไลน์</li>
+  </ol>
+</div>
+  </div>
+  <br>
+  <input type="checkbox" id="agree" required>
+  <label for="agree"> ยอมรับข้อตกลงในการใช้บริการของ เว็บไซต์ jib.co.th</label>
+  <br><br>
+  <button type="submit" style="background:green; color:white;">ยืนยันการสมัคร</button>
+  <button type="reset" style="background:red; color:white;">ยกเลิกข้อมูล</button>
+</div>
+
+    </fieldset>
+
+
+  </form>
+
+</body>
+</html>
